@@ -31,8 +31,8 @@ Overall score: **5.4 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (3/10) — Found 8/23 approved changesets -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,276 · **Forks**: 1,230 · **Open issues**: 1,392 · **Contributors**: 125
+- **Stars**: 7,277 · **Forks**: 1,231 · **Open issues**: 1,392 · **Contributors**: 125
 
 ## Totals (cumulative)
 
@@ -52,21 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 1 | 7 | 0 | 1 | 0 |
-| 90d | 2026-09-01 | 0 | 2 | 12 | 0 | 2 | 0 |
-| last180d | 2026-06-03 | 0 | 2 | 23 | 1 | 7 | 0 |
-| 360d | 2025-12-05 | 0 | 3 | 30 | 6 | 15 | 0 |
-| last720d | 2024-12-10 | 0 | 3 | 37 | 10 | 36 | 11 |
-
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/newman). **2** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `6.2.3` | ✅ latest |
-| Nix unstable | `6.2.3` | ✅ latest |
+| 30d | 2026-11-01 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 1 | 7 | 0 | 1 | 3 |
+| 90d | 2026-09-02 | 0 | 2 | 12 | 0 | 2 | 5 |
+| last180d | 2026-06-04 | 0 | 2 | 23 | 1 | 7 | 5 |
+| 360d | 2025-12-06 | 0 | 3 | 30 | 6 | 15 | 7 |
+| last720d | 2024-12-11 | 0 | 3 | 37 | 10 | 36 | 11 |
 
 ## Improve this data
 
@@ -77,4 +68,4 @@ Install metadata for newman lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:33:19Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:55:29Z._
