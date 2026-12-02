@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T15:55:07Z
+  collectedAt: 2026-12-02T22:24:09Z
 timeline:
   created: 2014-03-05
   lastCommit: 2026-10-09
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 7277
+  star: 7278
   watcher: 160
   fork: 1231
   release: 0
@@ -29,7 +29,7 @@ language:
 totalBytes: 342952
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 0
     openPR: 2
@@ -37,39 +37,39 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 1
     openPR: 7
     closedIssue: 0
     openIssue: 1
-    commit: 3
+    commit: 0
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
     mergedPR: 2
     openPR: 12
     closedIssue: 0
     openIssue: 2
-    commit: 5
+    commit: 0
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
     mergedPR: 2
     openPR: 23
     closedIssue: 1
     openIssue: 7
-    commit: 5
+    commit: 0
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
     mergedPR: 3
     openPR: 30
     closedIssue: 6
     openIssue: 15
-    commit: 7
+    commit: 0
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
     mergedPR: 3
     openPR: 37
@@ -85,7 +85,7 @@ total:
   commit: 4118
 ---
 path: /home/runner/.x-repo/github.com/postmanlabs/newman
-collectedAt: 2026-12-01T15:55:09Z
+collectedAt: 2026-12-02T22:24:11Z
 loc:
   Json:
     code: 21104
