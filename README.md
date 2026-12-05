@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1111 · **Open PRs**: 91 · **Closed issues**: 1135 · **Open issues**: 257 · **Commits**: 4118
+- **Releases**: 0 · **Merged PRs**: 1111 · **Open PRs**: 90 · **Closed issues**: 1135 · **Open issues**: 257 · **Commits**: 4118
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 1 | 7 | 0 | 0 | 3 |
-| 90d | 2026-09-05 | 0 | 2 | 12 | 0 | 2 | 5 |
-| last180d | 2026-06-07 | 0 | 2 | 23 | 1 | 7 | 5 |
-| 360d | 2025-12-09 | 0 | 3 | 30 | 5 | 15 | 7 |
-| last720d | 2024-12-14 | 0 | 3 | 37 | 10 | 36 | 11 |
+| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 1 | 7 | 0 | 0 | 3 |
+| 90d | 2026-09-06 | 0 | 2 | 12 | 0 | 2 | 5 |
+| last180d | 2026-06-08 | 0 | 2 | 23 | 1 | 7 | 5 |
+| 360d | 2025-12-10 | 0 | 3 | 29 | 5 | 15 | 7 |
+| last720d | 2024-12-15 | 0 | 3 | 36 | 10 | 36 | 11 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for newman lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:57:45Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:29:56Z._
