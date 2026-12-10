@@ -1,3 +1,14 @@
+- repo: nix_stable_25_11
+  srcname: newman
+  visiblename: newman
+  version: 6.2.1
+  origversion: null
+  status: outdated
+  summary: Command-line collection runner for Postman
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: newman
   binname: newman
@@ -50,10 +61,10 @@
     - freezeboy@github
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: newman
   visiblename: newman
-  version: 6.2.1
+  version: 6.2.2
   origversion: null
   status: outdated
   summary: Command-line collection runner for Postman
@@ -61,12 +72,12 @@
     - fallback-mnt-nix@repology
   licenses:
     - Apache-2.0
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: newman
   visiblename: newman
-  version: 6.2.2
+  version: 6.2.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Command-line collection runner for Postman
   maintainers:
     - fallback-mnt-nix@repology
