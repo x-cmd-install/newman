@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,290 · **Forks**: 1,230 · **Open issues**: 1,392 · **Contributors**: 126
+- **Stars**: 7,291 · **Forks**: 1,230 · **Open issues**: 1,392 · **Contributors**: 126
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1111 · **Open PRs**: 92 · **Closed issues**: 1135 · **Open issues**: 257 · **Commits**: 4118
+- **Releases**: 0 · **Merged PRs**: 1111 · **Open PRs**: 94 · **Closed issues**: 1135 · **Open issues**: 257 · **Commits**: 4118
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 5 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 2 | 10 | 0 | 1 | 5 |
-| last180d | 2026-06-28 | 0 | 2 | 24 | 1 | 7 | 5 |
-| 360d | 2025-12-30 | 0 | 3 | 31 | 4 | 14 | 7 |
-| last720d | 2025-01-04 | 0 | 3 | 37 | 10 | 36 | 11 |
+| 30d | 2026-11-27 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 7 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 0 | 2 | 12 | 0 | 1 | 5 |
+| last180d | 2026-06-30 | 0 | 2 | 26 | 1 | 7 | 5 |
+| 360d | 2026-01-01 | 0 | 3 | 33 | 4 | 14 | 7 |
+| last720d | 2025-01-06 | 0 | 3 | 39 | 10 | 35 | 11 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for newman lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:45:13Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:32:22Z._
