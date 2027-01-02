@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:34:10Z
+  collectedAt: 2027-01-02T05:52:53Z
 timeline:
   created: 2014-03-05
   lastCommit: 2026-10-09
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 7293
-  watcher: 159
-  fork: 1229
+  star: 7294
+  watcher: 160
+  fork: 1228
   release: 0
   contributor: 124
   pullRequest: 1932
@@ -29,63 +29,63 @@ language:
 totalBytes: 342952
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 4
+    openPR: 3
     closedIssue: 0
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
-    openPR: 6
+    openPR: 3
     closedIssue: 0
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 1
-    openPR: 11
+    openPR: 8
     closedIssue: 0
     openIssue: 1
     commit: 3
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 2
-    openPR: 26
+    openPR: 22
     closedIssue: 1
     openIssue: 7
     commit: 5
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 3
-    openPR: 33
+    openPR: 29
     closedIssue: 3
     openIssue: 14
     commit: 7
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 3
-    openPR: 39
+    openPR: 35
     closedIssue: 10
     openIssue: 35
     commit: 11
 total:
   release: 0
   mergedPR: 1111
-  openPR: 93
+  openPR: 89
   closedIssue: 1135
   openIssue: 257
   commit: 4118
 ---
 path: /home/runner/.x-repo/github.com/postmanlabs/newman
-collectedAt: 2027-01-01T06:34:11Z
+collectedAt: 2027-01-02T05:52:55Z
 loc:
   Json:
     code: 21104
